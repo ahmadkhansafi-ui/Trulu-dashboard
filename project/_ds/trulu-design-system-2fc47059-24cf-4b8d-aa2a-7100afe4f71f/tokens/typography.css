@@ -1,0 +1,47 @@
+/* Trulu — Typography tokens
+   Clean, bold sans-serif. Big punchy headlines, short and catchy.
+   NOTE: No brand font files were provided. Using Plus Jakarta Sans (Google Fonts)
+   as a friendly, geometric, bold sans that matches the rounded wordmark.
+   Flagged to user — swap @font-face / --font-* if real brand fonts arrive. */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Families */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body:    'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Weights */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+  --fw-extra:    800; /* @kind font */
+
+  /* Type scale — tuned for punchy social headlines */
+  --fs-2xs:  13px;
+  --fs-xs:   15px;
+  --fs-sm:   18px;
+  --fs-base: 22px;
+  --fs-lg:   28px;
+  --fs-xl:   38px;
+  --fs-2xl:  52px;
+  --fs-3xl:  72px;
+  --fs-4xl:  104px;  /* hero headline on 1080 canvases */
+
+  /* Line heights */
+  --lh-tight:   0.98; /* @kind font */
+  --lh-snug:    1.08; /* @kind font */
+  --lh-normal:  1.35; /* @kind font */
+  --lh-relaxed: 1.55; /* @kind font */
+
+  /* Letter spacing */
+  --ls-tight:  -0.03em; /* @kind font */
+  --ls-snug:   -0.015em; /* @kind font */
+  --ls-normal: 0; /* @kind font */
+  /* eyebrows / labels */
+  --ls-wide:   0.08em; /* @kind font */
+
+  /* Semantic roles */
+  --text-hero-weight: var(--fw-extra);
+  --text-hero-ls: var(--ls-tight);
+}

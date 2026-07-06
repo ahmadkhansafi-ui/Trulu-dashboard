@@ -1,0 +1,61 @@
+/* Trulu — Color tokens
+   Brand anchors + bright accents. Use accents generously; they make posts pop. */
+:root {
+  /* ---- Brand anchors ---- */
+  --trulu-blue: #1B9CD8;   /* primary anchor */
+  --trulu-cyan: #29ABE2;   /* secondary anchor / the logo dot */
+
+  /* Tints & shades of the anchors (for gradients, hovers, surfaces) */
+  --blue-700: #1374A2;
+  --blue-600: #1B9CD8;
+  --blue-500: #29ABE2;
+  --blue-300: #7FD0F0;
+  --blue-100: #D6F0FB;
+  --blue-50:  #EFF9FE;
+
+  /* ---- Bright accents (the scroll-stoppers) ---- */
+  --coral:  #FF6B5C;
+  --amber:  #FFB020;
+  --green:  #18C29C;
+  --purple: #7B6CF6;
+  --pink:   #FF5DA2;
+
+  /* ---- Neutrals ---- */
+  --ink:        #15171A;   /* near-black, the wordmark color */
+  --ink-soft:   #3D434B;
+  --grey-500:   #6B7280;
+  --grey-400:   #9AA3AD;
+  --grey-300:   #CBD2DA;
+  --grey-200:   #E6EAEF;
+  --grey-100:   #F2F5F8;
+  --white:      #FFFFFF;
+
+  /* Logo swoosh greys */
+  --swoosh-grey: #A7AcB2;
+
+  /* ---- Semantic aliases ---- */
+  --text-strong:   var(--ink);
+  --text-body:     var(--ink-soft);
+  --text-muted:    var(--grey-500);
+  --text-on-brand: var(--white);
+
+  --surface-page:  var(--white);
+  --surface-card:  var(--white);
+  --surface-soft:  var(--blue-50);
+  --surface-sunk:  var(--grey-100);
+
+  --border-subtle: var(--grey-200);
+  --border-strong: var(--grey-300);
+
+  --accent-primary: var(--trulu-blue);
+  --accent-cyan:    var(--trulu-cyan);
+
+  --success: var(--green);
+  --warning: var(--amber);
+  --danger:  var(--coral);
+
+  /* ---- Signature gradients ---- */
+  --grad-brand: linear-gradient(135deg, var(--trulu-cyan) 0%, var(--trulu-blue) 55%, var(--blue-700) 100%); /* @kind color */
+  --grad-brand-soft: linear-gradient(160deg, #EAF7FE 0%, #D6F0FB 100%); /* @kind color */
+  --grad-sky: linear-gradient(180deg, var(--trulu-cyan) 0%, var(--trulu-blue) 100%); /* @kind color */
+}

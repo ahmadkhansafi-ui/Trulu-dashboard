@@ -1,0 +1,24 @@
+/* Trulu — Spacing & layout tokens
+   Lots of white space — bold but never cluttered. Base unit = 4px. */
+:root {
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  24px;
+  --space-6:  32px;
+  --space-7:  48px;
+  --space-8:  64px;
+  --space-9:  96px;
+  --space-10: 128px;
+
+  /* Canvas safe-area padding for social posts */
+  --post-pad-square: 88px;   /* on a 1080 square */
+  --post-pad-story:  96px;   /* on a 1080x1920 story */
+
+  /* Container widths */
+  --post-square: 1080px;
+  --post-story-w: 1080px;
+  --post-story-h: 1920px;
+}
