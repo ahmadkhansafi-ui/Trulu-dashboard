@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  --color-trulu-blue: #1b9cd8;
+  --color-trulu-cyan: #29abe2;
+
+  --color-coral: #ff6b5c;
+  --color-amber: #ffb020;
+  --color-green: #18c29c;
+  --color-purple: #7b6cf6;
+  --color-pink: #ff5da2;
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+  --radius-card: 32px;
+  --radius-pill: 999px;
+}
+
+:root {
+  --app-bg: #f6f8fb;
+  --surface: #ffffff;
+  --toast-bg: #15171a;
+  --toast-fg: #ffffff;
+
+  --ink: #15171a;
+  --ink-soft: #3d434b;
+  --grey-500: #6b7280;
+  --grey-400: #9aa3ad;
+  --grey-300: #cbd2da;
+  --grey-200: #e6eaef;
+  --grey-100: #f2f5f8;
+
+  --border-subtle: var(--grey-200);
+  --border-strong: var(--grey-300);
+
+  --trulu-blue: #1b9cd8;
+  --trulu-cyan: #29abe2;
+  --coral: #ff6b5c;
+  --amber: #ffb020;
+  --green: #18c29c;
+  --purple: #7b6cf6;
+  --pink: #ff5da2;
+
+  --blue-50: #eff9fe;
+  --blue-100: #d6f0fb;
+  --blue-700: #1374a2;
+
+  --grad-brand: linear-gradient(135deg, #29abe2 0%, #1b9cd8 55%, #1374a2 100%);
+  --grad-brand-soft: linear-gradient(160deg, #eaf7fe 0%, #d6f0fb 100%);
+
+  --shadow-sm: 0 2px 8px rgba(27, 156, 216, 0.1);
+  --shadow-md: 0 10px 28px rgba(27, 156, 216, 0.16);
+  --shadow-lg: 0 24px 60px rgba(27, 156, 216, 0.22);
+  --shadow-pop: 0 14px 34px rgba(255, 107, 92, 0.28);
+  --ring: 0 0 0 4px rgba(41, 171, 226, 0.35);
+
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  --app-bg: #0f1319;
+  --surface: #1a2028;
+  --toast-bg: #2a323c;
+  --toast-fg: #ffffff;
+  --ink: #e9edf2;
+  --ink-soft: #b4bec9;
+  --grey-500: #8b97a4;
+  --grey-400: #69737e;
+  --grey-300: #49525c;
+  --grey-200: #323a43;
+  --grey-100: #232a32;
+  --border-subtle: #282f38;
+  --border-strong: #3a434e;
+  --blue-50: rgba(41, 171, 226, 0.16);
+  --blue-100: rgba(41, 171, 226, 0.26);
+  --blue-700: #6fc8ee;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--app-bg);
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+}
+
+::placeholder {
+  color: var(--grey-400);
+}
+
+input[type="date"] {
+  color-scheme: light;
+}
+[data-theme="dark"] input[type="date"] {
+  color-scheme: dark;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes floatA {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(26px, -34px) rotate(24deg);
+  }
+}
+@keyframes floatB {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(-30px, 28px) rotate(-20deg);
+  }
+}
+@keyframes floatC {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(18px, 30px);
+  }
+}
+
+.bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.bg-layer .sh {
+  position: absolute;
+  opacity: 0.11;
+  will-change: transform;
+}
+[data-theme="dark"] .bg-layer .sh {
+  opacity: 0.15;
+}
+.bg-layer .ring {
+  border-radius: 999px;
+  border-style: solid;
+}
+.bg-layer .dot {
+  border-radius: 999px;
+}
+.bg-layer .pill {
+  border-radius: 999px;
+}
+.bg-layer .plus {
+  font-weight: 900;
+  line-height: 1;
+  font-family: var(--font-display);
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg-layer .sh {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--grey-300);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
